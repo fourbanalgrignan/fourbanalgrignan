@@ -652,9 +652,7 @@ html, body, #quarto-content {
       <h2>La Chambre de lecture</h2>
       <p>
         L'intérieur du four banal est transformé en un espace
-        à l'atmosphère sombre, composé de têtes de mort au sol,
-        de silhouettes de mains noires, d'un visage crachant
-        de l'eau et de jeux de lumière blanche.
+        à l'atmosphère sombre, composé de têtes de mort au sol, un visage crachant de l’eau et des lumières blanches fixées aux murs, devant lesquelles se découpent des silhouettes de mains équivoques.
       </p>
     </div>
 
